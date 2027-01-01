@@ -43,4 +43,4 @@ def pdgref(pattern: URLPattern) -> RoleFunction:
         node = nodes.reference(rawtext, link_text, refuri=url, **options)
         return [node], []
 
-    return role  # ty:ignore[invalid-return-type]
+    return role  # ty:ignore[invalid-explicit-return]

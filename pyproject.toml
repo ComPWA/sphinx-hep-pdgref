@@ -262,7 +262,7 @@ ignore = [
     "undocumented-public-init",
     "undocumented-public-method",
     "unspecified-encoding",
-    "unused-function-argument",
+    "unused-function-parameter",
 ]
 select = ["ALL"]
 task-tags = ["cspell"]
