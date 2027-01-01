@@ -16,7 +16,7 @@ if TYPE_CHECKING:
 
 
 def pdgref(pattern: URLPattern) -> RoleFunction:
-    def role(  # ruff: ignore[too-many-arguments, too-many-positional-arguments]
+    def role(  # ruff: ignore[too-many-parameters, too-many-positional-parameters]
         name: str,
         rawtext: str,
         text: str,

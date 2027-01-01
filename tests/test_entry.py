@@ -48,7 +48,7 @@ class TestPDGEntry:
             entry = PDGEntry.from_str(text)
             assert entry == expected
             assert entry.first_page == first_page
-            from_eval = eval(str(entry))  # ruff: ignore[suspicious-eval-usage]
+            from_eval = eval(str(entry))  # ruff: ignore[eval]
             assert entry == from_eval
 
 
