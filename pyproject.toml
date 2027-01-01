@@ -46,7 +46,7 @@ Source = "https://github.com/ComPWA/sphinx-hep-pdgref"
 
 [dependency-groups]
 dev = [
-    "ruff",
+    "ruff>=0.17.7",
     "ty",
     { include-group = "style" },
     { include-group = "test" },
@@ -240,19 +240,20 @@ ignore = [
     "DOC",
     "PTH",
     "any-type",
-    "if-else-block-instead-of-if-exp",
-    "incorrect-blank-line-before-class",
+    "docstring-section-name-without-colon",
+    "if-else-assignment-to-same-variable",
+    "incorrect-blank-line-before-class-docstring",
     "line-too-long",
     "logging-f-string",
+    "manual-path-read",
+    "manual-path-write",
     "missing-copyright-notice",
-    "missing-dashed-underline-after-section",
-    "missing-section-name-colon",
+    "missing-docstring-section-underline",
     "missing-trailing-comma",
-    "multi-line-summary-second-line",
+    "multiline-docstring-summary-on-first-line",
     "non-empty-init-module",
     "outdated-version-block",
     "pytest-fixture-incorrect-parentheses-style",
-    "read-whole-file",
     "reimplemented-starmap",
     "single-line-implicit-string-concatenation",
     "undocumented-magic-method",
@@ -261,8 +262,7 @@ ignore = [
     "undocumented-public-init",
     "undocumented-public-method",
     "unspecified-encoding",
-    "unused-function-argument",
-    "write-whole-file",
+    "unused-function-parameter",
 ]
 select = ["ALL"]
 task-tags = ["cspell"]
@@ -277,14 +277,14 @@ split-on-trailing-comma = false
     "D",
     "T20",
     "assert",
-    "boolean-type-hint-positional-argument",
+    "boolean-annotated-positional-parameter",
     "float-equality-comparison",
     "implicit-namespace-package",
     "import-private-name",
     "magic-value-comparison",
-    "no-self-use",
     "private-member-access",
-    "too-many-arguments",
+    "too-many-parameters",
+    "unused-self",
 ]
 
 [tool.ruff.lint.pydocstyle]
@@ -313,7 +313,7 @@ key-empty = "off"
 
 [[tool.tombi.schemas]]
 root = "tool.compwa.policy"
-path = "https://raw.githubusercontent.com/ComPWA/policy/0.10.7/compwa-policy.schema.json"
+path = "https://raw.githubusercontent.com/ComPWA/policy/0.10.13/compwa-policy.schema.json"
 include = ["pyproject.toml"]
 
 [tool.ty.rules]

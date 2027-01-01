@@ -16,7 +16,7 @@ if TYPE_CHECKING:
 
 
 def pdgref(pattern: URLPattern) -> RoleFunction:
-    def role(  # ruff: ignore[too-many-arguments, too-many-positional-arguments]
+    def role(  # ruff: ignore[too-many-parameters, too-many-positional-parameters]
         name: str,
         rawtext: str,
         text: str,
@@ -43,4 +43,4 @@ def pdgref(pattern: URLPattern) -> RoleFunction:
         node = nodes.reference(rawtext, link_text, refuri=url, **options)
         return [node], []
 
-    return role  # ty:ignore[invalid-return-type]
+    return role  # ty:ignore[invalid-explicit-return]
